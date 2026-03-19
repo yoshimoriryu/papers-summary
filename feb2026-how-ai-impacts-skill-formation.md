@@ -55,3 +55,4 @@ But i would argue there is multiple point which overlooked in this study:
 1. different background; there is the pros and the noobs (IQ-wise)
 2. different environment; interview setup (time pressure) vs comfy working setup. I find time pressure setup to be more "intimidating" than the one without. This might cause behaviour change on participants
 3. AI assistance baseline adaptability; to be fair, to make it equal, study shouldve conducted on ppl with same experience (time-wise) on using AI assistance. But I understand the complexity and costs of this studies.
+4. different baseline knowledge; study mention that theres participants which only ask clarification question, but able to finish task relatively fast than the AI assisted participant. This might show fluency in fundamentals which tend to differ across participants regarding year of experience.
